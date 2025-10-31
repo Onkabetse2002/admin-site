@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Jobs in Northern Cape</title>
+    <link rel="stylesheet" href="styles/styles.css">  
+</head>
+<body>
+    <header>
+        <h1>Admin Dashboard</h1>
+        <button id="logout">Logout</button>
+    </header>
+    <main>
+        <h2>All Jobs</h2>
+        <button id="add-job-btn">Add New Job</button>
+        <div id="jobs-list"></div>
+        <!-- Modal for adding/editing -->
+        <div id="job-modal" style="display:none;">
+            <form id="job-form">
+                <input type="text" id="title" placeholder="Job Title" required>
+                <input type="text" id="company" placeholder="Company" required>
+                <input type="text" id="location" placeholder="Location" required>
+                <textarea id="description" placeholder="Description" required></textarea>
+                <input type="date" id="date" required>
+                <button type="submit">Save Job</button>
+                <button type="button" id="cancel">Cancel</button>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p>© 2025 Jobs in Northern Cape | Built with ❤️</p>
+    </footer>
+    <script src="scripts/script.js"></script>  <!-- Your path: scripts/script.js -->
+</body>
+</html>
